@@ -1,8 +1,8 @@
-Visualização de Dados com Python e Plotly
+##Visualização de Dados com Python e Plotly##
 
 Este repositório documenta o meu progresso prático na criação de gráficos e painéis interativos utilizando Python. O objetivo é transformar bases de dados em informações visuais claras e de fácil interpretação.
 
-Bibliotecas Utilizadas
+#Bibliotecas Utilizadas#
 - **Python**
 - **Pandas**: Para importação, agrupamento e tratamento dos dados.
 - **Plotly Express**: Para a geração de gráficos interativos.
